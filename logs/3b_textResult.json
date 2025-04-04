@@ -1,212 +1,146 @@
 {
   "tests": 12,
-  "failures": 12,
+  "failures": 1,
   "disabled": 0,
   "errors": 0,
-  "timestamp": "2025-04-04T06:10:17Z",
-  "time": "0.005s",
+  "timestamp": "2025-04-04T12:07:24Z",
+  "time": "52.408s",
   "name": "AllTests",
   "testsuites": [
     {
       "name": "ContainerWrapperTester",
       "tests": 12,
-      "failures": 12,
+      "failures": 1,
       "disabled": 0,
       "errors": 0,
-      "timestamp": "2025-04-04T06:10:17Z",
-      "time": "0.004s",
+      "timestamp": "2025-04-04T12:07:24Z",
+      "time": "52.408s",
       "testsuite": [
         {
           "name": "constructionLotsOfElementsWithDefaultConstructor_expectedNoCrash",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 35,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
-          "classname": "ContainerWrapperTester",
-          "failures": [
-            {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:45\nFailed\nDefault constructor not implemented!\n",
-              "type": ""
-            }
-          ]
+          "timestamp": "2025-04-04T12:07:24Z",
+          "time": "0.012s",
+          "classname": "ContainerWrapperTester"
         },
         {
           "name": "constructionFromArray_expectedElementsCopied",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 49,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
-          "classname": "ContainerWrapperTester",
-          "failures": [
-            {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:56\nFailed\nConstructor, which is copying from array not implemented!\n",
-              "type": ""
-            }
-          ]
+          "timestamp": "2025-04-04T12:07:24Z",
+          "time": "0.001s",
+          "classname": "ContainerWrapperTester"
         },
         {
           "name": "pushBackManyElements",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 60,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
-          "classname": "ContainerWrapperTester",
-          "failures": [
-            {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:71\nFailed\nMethod push_back() not implemented!\n",
-              "type": ""
-            }
-          ]
+          "timestamp": "2025-04-04T12:07:24Z",
+          "time": "0.006s",
+          "classname": "ContainerWrapperTester"
         },
         {
           "name": "pushFrontManyElements",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 75,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
-          "classname": "ContainerWrapperTester",
-          "failures": [
-            {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:86\nFailed\nMethod push_back() not implemented!\n",
-              "type": ""
-            }
-          ]
+          "timestamp": "2025-04-04T12:07:24Z",
+          "time": "16.235s",
+          "classname": "ContainerWrapperTester"
         },
         {
           "name": "insertingInRandomPositionManyElements",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 90,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
-          "classname": "ContainerWrapperTester",
-          "failures": [
-            {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:102\nFailed\nMethod insert() not implemented!\n",
-              "type": ""
-            }
-          ]
+          "timestamp": "2025-04-04T12:07:41Z",
+          "time": "8.179s",
+          "classname": "ContainerWrapperTester"
         },
         {
           "name": "randomAccess",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 106,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
-          "classname": "ContainerWrapperTester",
-          "failures": [
-            {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:118\nFailed\nMethod at() not implemented!\n",
-              "type": ""
-            }
-          ]
+          "timestamp": "2025-04-04T12:07:49Z",
+          "time": "0.02s",
+          "classname": "ContainerWrapperTester"
         },
         {
           "name": "sorting",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 122,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
-          "classname": "ContainerWrapperTester",
-          "failures": [
-            {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:137\nFailed\nMethod sort() not implemented!\n",
-              "type": ""
-            }
-          ]
+          "timestamp": "2025-04-04T12:07:49Z",
+          "time": "0.115s",
+          "classname": "ContainerWrapperTester"
         },
         {
           "name": "randomErase",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 141,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
-          "classname": "ContainerWrapperTester",
-          "failures": [
-            {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:155\nFailed\nMethod erase() not implemented!\n",
-              "type": ""
-            }
-          ]
+          "timestamp": "2025-04-04T12:07:49Z",
+          "time": "9.291s",
+          "classname": "ContainerWrapperTester"
         },
         {
           "name": "count_expectedAllElementsCounted",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 159,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
-          "classname": "ContainerWrapperTester",
-          "failures": [
-            {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:169\nFailed\nMethod count() not implemented!\n",
-              "type": ""
-            }
-          ]
+          "timestamp": "2025-04-04T12:07:58Z",
+          "time": "0.004s",
+          "classname": "ContainerWrapperTester"
         },
         {
           "name": "findElement",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 173,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
+          "timestamp": "2025-04-04T12:07:58Z",
+          "time": "0.004s",
           "classname": "ContainerWrapperTester",
           "failures": [
             {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:190\nFailed\nMethod find() not implemented!\n",
+              "failure": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp:181\nExpected equality of these values:\n  std::numeric_limits<size_t>::max()\n    Which is: 18446744073709551615\n  wrapper.find(notExistingElement)\n    Which is: 99999\n",
               "type": ""
             }
           ]
         },
         {
           "name": "popFront",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 194,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
-          "classname": "ContainerWrapperTester",
-          "failures": [
-            {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:210\nFailed\nMethod pop_front() not implemented!\n",
-              "type": ""
-            }
-          ]
+          "timestamp": "2025-04-04T12:07:58Z",
+          "time": "18.474s",
+          "classname": "ContainerWrapperTester"
         },
         {
           "name": "popBack",
-          "file": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp",
+          "file": "\/tmp\/tmprs88v9qb\/student\/unit_tests\/containerWrapperTests.cpp",
           "line": 214,
           "status": "RUN",
           "result": "COMPLETED",
-          "timestamp": "2025-04-04T06:10:17Z",
-          "time": "0s",
-          "classname": "ContainerWrapperTester",
-          "failures": [
-            {
-              "failure": "\/tmp\/tmp4obr25np\/student\/unit_tests\/containerWrapperTests.cpp:230\nFailed\nMethod pop_back() not implemented!\n",
-              "type": ""
-            }
-          ]
+          "timestamp": "2025-04-04T12:08:17Z",
+          "time": "0.059s",
+          "classname": "ContainerWrapperTester"
         }
       ]
     }
