@@ -1,0 +1,96 @@
+Running main() from /tmp/tmp4obr25np/student/unit_tests/lib/googletest/src/gtest_main.cc
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from ContainerWrapperTester
+[ RUN      ] ContainerWrapperTester.constructionLotsOfElementsWithDefaultConstructor_expectedNoCrash
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:45: Failure
+Failed
+Default constructor not implemented!
+
+[  FAILED  ] ContainerWrapperTester.constructionLotsOfElementsWithDefaultConstructor_expectedNoCrash (0 ms)
+[ RUN      ] ContainerWrapperTester.constructionFromArray_expectedElementsCopied
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:56: Failure
+Failed
+Constructor, which is copying from array not implemented!
+
+[  FAILED  ] ContainerWrapperTester.constructionFromArray_expectedElementsCopied (0 ms)
+[ RUN      ] ContainerWrapperTester.pushBackManyElements
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:71: Failure
+Failed
+Method push_back() not implemented!
+
+[  FAILED  ] ContainerWrapperTester.pushBackManyElements (0 ms)
+[ RUN      ] ContainerWrapperTester.pushFrontManyElements
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:86: Failure
+Failed
+Method push_back() not implemented!
+
+[  FAILED  ] ContainerWrapperTester.pushFrontManyElements (0 ms)
+[ RUN      ] ContainerWrapperTester.insertingInRandomPositionManyElements
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:102: Failure
+Failed
+Method insert() not implemented!
+
+[  FAILED  ] ContainerWrapperTester.insertingInRandomPositionManyElements (0 ms)
+[ RUN      ] ContainerWrapperTester.randomAccess
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:118: Failure
+Failed
+Method at() not implemented!
+
+[  FAILED  ] ContainerWrapperTester.randomAccess (0 ms)
+[ RUN      ] ContainerWrapperTester.sorting
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:137: Failure
+Failed
+Method sort() not implemented!
+
+[  FAILED  ] ContainerWrapperTester.sorting (0 ms)
+[ RUN      ] ContainerWrapperTester.randomErase
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:155: Failure
+Failed
+Method erase() not implemented!
+
+[  FAILED  ] ContainerWrapperTester.randomErase (0 ms)
+[ RUN      ] ContainerWrapperTester.count_expectedAllElementsCounted
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:169: Failure
+Failed
+Method count() not implemented!
+
+[  FAILED  ] ContainerWrapperTester.count_expectedAllElementsCounted (0 ms)
+[ RUN      ] ContainerWrapperTester.findElement
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:190: Failure
+Failed
+Method find() not implemented!
+
+[  FAILED  ] ContainerWrapperTester.findElement (0 ms)
+[ RUN      ] ContainerWrapperTester.popFront
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:210: Failure
+Failed
+Method pop_front() not implemented!
+
+[  FAILED  ] ContainerWrapperTester.popFront (0 ms)
+[ RUN      ] ContainerWrapperTester.popBack
+/tmp/tmp4obr25np/student/unit_tests/containerWrapperTests.cpp:230: Failure
+Failed
+Method pop_back() not implemented!
+
+[  FAILED  ] ContainerWrapperTester.popBack (0 ms)
+[----------] 12 tests from ContainerWrapperTester (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (5 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 12 tests, listed below:
+[  FAILED  ] ContainerWrapperTester.constructionLotsOfElementsWithDefaultConstructor_expectedNoCrash
+[  FAILED  ] ContainerWrapperTester.constructionFromArray_expectedElementsCopied
+[  FAILED  ] ContainerWrapperTester.pushBackManyElements
+[  FAILED  ] ContainerWrapperTester.pushFrontManyElements
+[  FAILED  ] ContainerWrapperTester.insertingInRandomPositionManyElements
+[  FAILED  ] ContainerWrapperTester.randomAccess
+[  FAILED  ] ContainerWrapperTester.sorting
+[  FAILED  ] ContainerWrapperTester.randomErase
+[  FAILED  ] ContainerWrapperTester.count_expectedAllElementsCounted
+[  FAILED  ] ContainerWrapperTester.findElement
+[  FAILED  ] ContainerWrapperTester.popFront
+[  FAILED  ] ContainerWrapperTester.popBack
+
+12 FAILED TESTS
