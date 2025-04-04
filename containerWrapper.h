@@ -51,18 +51,18 @@ Liczy sie przejście testów, aczkolwiek dobrze jakby tez nie bylo warningow i w
 #include <cstddef> // std::size_t
 #include <cstdint> // std::int64_t
 
-#define UNIMPLEMENTED_DEFAULT_CONSTRUCTOR
-#define UNIMPLEMENTED_CONSTRUCTOR_COPYING_FROM_ARRAY
-#define UNIMPLEMENTED_PUSH_BACK
-#define UNIMPLEMENTED_PUSH_FRONT
-#define UNIMPLEMENTED_INSERT
-#define UNIMPLEMENTED_AT
-#define UNIMPLEMENTED_SORT
-#define UNIMPLEMENTED_ERASE
-#define UNIMPLEMENTED_COUNT
-#define UNIMPLEMENTED_FIND
-#define UNIMPLEMENTED_POP_FRONT
-#define UNIMPLEMENTED_POP_BACK
+// #define UNIMPLEMENTED_DEFAULT_CONSTRUCTOR
+// #define UNIMPLEMENTED_CONSTRUCTOR_COPYING_FROM_ARRAY
+// #define UNIMPLEMENTED_PUSH_BACK
+// #define UNIMPLEMENTED_PUSH_FRONT
+// #define UNIMPLEMENTED_INSERT
+// #define UNIMPLEMENTED_AT
+// #define UNIMPLEMENTED_SORT
+// #define UNIMPLEMENTED_ERASE
+// #define UNIMPLEMENTED_COUNT
+// #define UNIMPLEMENTED_FIND
+// #define UNIMPLEMENTED_POP_FRONT
+// #define UNIMPLEMENTED_POP_BACK
 
 
 /// @brief Klasa abstrakcyjna `IContainerWrapper`, wszystkie metody czysto virtualne powinny być zaimplementowane
@@ -143,6 +143,59 @@ public:
     using value_type = IContainerWrapper::value_type;
 
     // TODO: ...
+    VectorWrapper() = default;
+    VectorWrapper(const value_type* data, std::size_t length)
+    {
+        impl_.assign(data, data + length);
+    }
+
+    void push_back(const value_type& value) override {impl_.push_back(value);}
+    void push_front(const value_type& value) override
+    {
+        impl_.emplace(impl_.begin(), value);
+    }
+    void insert(const value_type& value, std::size_t index) override
+    {
+        if (index > impl_.size())
+            {
+                throw std::out_of_range("insert: index out of bounds");
+            }
+        impl_.insert(impl_.begin() + index, value);
+    }
+    std::size_t size() const override { return {impl_.size()}; }
+    value_type& at(std::size_t index) override {return impl_.at(index);};
+    void sort() override {std::sort(impl_.begin(), impl_.end());}
+    void erase(std::size_t index) override {impl_.erase(impl_.begin()+index);}
+    value_type count() const override
+    {
+        if (impl_.empty()) { return {}; }
+        long long sum = 0;
+        for (int i = 0; i<impl_.size(); i++)
+            {
+                sum += impl_.at(i);
+            }
+        return sum;
+    }
+    std::size_t find(const value_type& value) const override
+    {
+        if (impl_.empty()) { return std::string::npos; }
+        for (int i = 0; i<impl_.size(); i++) { if (impl_.at(i) == value) {return i;} }
+        return impl_.back();
+    }
+    value_type pop_front() override
+    {
+        if (impl_.empty()) { throw std::out_of_range("pop_front from empty vector");}
+        value_type val = impl_.front();
+        impl_.erase(impl_.begin());
+        return val;
+    }
+    value_type pop_back() override
+    {
+        if (impl_.empty()) { throw std::out_of_range("pop_back from empty vector"); }
+        value_type val = impl_.back();
+        impl_.pop_back();
+        return val;
+    }
 
 protected: // lub private: zaleznie czy po VectorWrapper bedzie dziedziczyc VectorPreallocatedWrapper czy nie
     std::vector<value_type> impl_;
@@ -182,8 +235,8 @@ private:
 };
 
 /// @brief Alias typu, ktory bedzie podlegac testom (odkomentuj wybrany)
-using ContainerWrapper = LazyContainerWrapper;
-// using ContainerWrapper = VectorWrapper;
+//using ContainerWrapper = LazyContainerWrapper;
+ using ContainerWrapper = VectorWrapper;
 // using ContainerWrapper = VectorPreallocatedWrapper;
 // using ContainerWrapper = ListWrapper;
 // using ContainerWrapper = DequeWrapper;
