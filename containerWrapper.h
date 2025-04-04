@@ -180,7 +180,7 @@ public:
     {
         if (impl_.empty()) { return std::string::npos; }
         for (int i = 0; i<impl_.size(); i++) { if (impl_.at(i) == value) {return i;} }
-        return impl_.back();
+        return std::numeric_limits<std::size_t>::max();
     }
     value_type pop_front() override
     {
