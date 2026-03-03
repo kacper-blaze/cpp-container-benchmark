@@ -1,0 +1,360 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						5
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						7
+					]
+				},
+				{
+					"build" : "unit_tests",
+					"childIndexes" : 
+					[
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-unit_tests-Debug-0ce42512f8138941b18c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "unit_tests",
+					"targetIndexes" : 
+					[
+						9,
+						10
+					]
+				},
+				{
+					"build" : "unit_tests/lib",
+					"childIndexes" : 
+					[
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-unit_tests.lib-Debug-d110a570b8a825b4ad62.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 2,
+					"source" : "unit_tests/lib"
+				},
+				{
+					"build" : "unit_tests/lib/googlemock",
+					"childIndexes" : 
+					[
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-unit_tests.lib.googlemock-Debug-99bfe50ac2af7fcd0ed4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 3,
+					"source" : "unit_tests/lib/googlemock",
+					"targetIndexes" : 
+					[
+						3,
+						4
+					]
+				},
+				{
+					"build" : "unit_tests/lib/googletest",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-unit_tests.lib.googletest-Debug-db10f1eee2e7498b9fd2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 4,
+					"source" : "unit_tests/lib/googletest",
+					"targetIndexes" : 
+					[
+						5,
+						6
+					]
+				},
+				{
+					"build" : "benchmark",
+					"childIndexes" : 
+					[
+						6
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-benchmark-Debug-b1f9c84cc15063a9b835.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 5,
+					"source" : "benchmark",
+					"targetIndexes" : 
+					[
+						2,
+						8
+					]
+				},
+				{
+					"build" : "benchmark/lib",
+					"childIndexes" : 
+					[
+						7
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-benchmark.lib-Debug-cd0fc1102a584d3107b3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 5,
+					"projectIndex" : 6,
+					"source" : "benchmark/lib"
+				},
+				{
+					"build" : "benchmark/lib/src",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-benchmark.lib.src-Debug-a5facfb6eeb1790ecf48.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 6,
+					"source" : "benchmark/lib/src",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						5
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "lab5ContainersBenchmark",
+					"targetIndexes" : 
+					[
+						7
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "unit_tests",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						9,
+						10
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						3
+					],
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "googletest-distribution",
+					"parentIndex" : 1
+				},
+				{
+					"childIndexes" : 
+					[
+						4
+					],
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "gmock",
+					"parentIndex" : 2,
+					"targetIndexes" : 
+					[
+						3,
+						4
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "gtest",
+					"parentIndex" : 3,
+					"targetIndexes" : 
+					[
+						5,
+						6
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						6
+					],
+					"directoryIndexes" : 
+					[
+						5
+					],
+					"name" : "container_benchmark",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						2,
+						8
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						6,
+						7
+					],
+					"name" : "benchmark",
+					"parentIndex" : 5,
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 7,
+					"id" : "benchmark::@f03aa416027498cbcbd9",
+					"jsonFile" : "target-benchmark-Debug-a293deb77b1aaabfe05f.json",
+					"name" : "benchmark",
+					"projectIndex" : 6
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "benchmark_main::@f03aa416027498cbcbd9",
+					"jsonFile" : "target-benchmark_main-Debug-a9cbc6da7eda2d8343ef.json",
+					"name" : "benchmark_main",
+					"projectIndex" : 6
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "container_benchmark::@3e2e920e28e9d6b4e283",
+					"jsonFile" : "target-container_benchmark-Debug-8510406349bc07b1884a.json",
+					"name" : "container_benchmark",
+					"projectIndex" : 5
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "gmock::@52ec1d02e877a017051b",
+					"jsonFile" : "target-gmock-Debug-209119752148d1334ee9.json",
+					"name" : "gmock",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "gmock_main::@52ec1d02e877a017051b",
+					"jsonFile" : "target-gmock_main-Debug-35e5737b70c2ff145879.json",
+					"name" : "gmock_main",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest::@4861b70fbc9a3a9bea20",
+					"jsonFile" : "target-gtest-Debug-ff1c5a9e17f6459cb37b.json",
+					"name" : "gtest",
+					"projectIndex" : 4
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest_main::@4861b70fbc9a3a9bea20",
+					"jsonFile" : "target-gtest_main-Debug-e9251fc37fc484007b11.json",
+					"name" : "gtest_main",
+					"projectIndex" : 4
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lab5ContainersBenchmark::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lab5ContainersBenchmark-Debug-8393aff409d57a59b49f.json",
+					"name" : "lab5ContainersBenchmark",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "run_container_benchmark::@3e2e920e28e9d6b4e283",
+					"jsonFile" : "target-run_container_benchmark-Debug-cf4e122890c2111cd174.json",
+					"name" : "run_container_benchmark",
+					"projectIndex" : 5
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "run_unit_tests::@2bb15649ce016d6c8322",
+					"jsonFile" : "target-run_unit_tests-Debug-717008a113068468da93.json",
+					"name" : "run_unit_tests",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "unit_tests::@2bb15649ce016d6c8322",
+					"jsonFile" : "target-unit_tests-Debug-677a6f5f4d119801b0a3.json",
+					"name" : "unit_tests",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/blaze/Desktop/studia/CLionProjects/pp-2-lab-5-container-benchmark/cmake-build-debug",
+		"source" : "/home/blaze/Desktop/studia/CLionProjects/pp-2-lab-5-container-benchmark"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
