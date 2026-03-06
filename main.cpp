@@ -1,17 +1,29 @@
 #include <iostream>
 #include "containerWrapper.h"
 
-/**
-  @mainpage Laboratorium 5
+constexpr inline size_t compileTimeStrlen(const char* text) noexcept
+{
+    return (*text ? 1+compileTimeStrlen(text+1) : 0);
+}
 
-  Tresc zadan dla w pliku `README.md`
+constexpr inline size_t compileTimeCountFirstDigits(const char* text) noexcept
+{
+    return (*text && ('0'<=*text && *text<='9') ? 1+compileTimeCountFirstDigits(text+1) : 0);
+}
 
-  Ponizszy plik jest do testow manualnych (jak ktos jeszcze nie jest obeznany z testami jednostkowymi)
+constexpr inline bool compileTimeIsDigit(const char* text) noexcept
+{
+    return compileTimeStrlen(text) == compileTimeCountFirstDigits(text);
+}
 
-  Tresc do implementacji - szukaj w plikach *.h
-**/
+constexpr inline bool compileTimeContains(const char* text, char letter) noexcept
+{
+    if ('\n' == *text)
+        return false;
 
+    return *text == letter ? 1 : compileTimeContains(text+1, letter);
+}
 int main()
 {
-    std::cout << "Hello World!" << std::endl;
+    return 0;
 }
